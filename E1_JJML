@@ -1,0 +1,7 @@
+#JJML
+#Programa que muestra nombre completo y grado
+print("Joseph")
+print("de Jesús")
+print("Marroquin")
+print("de Leon")
+print("5to Compu 'B'")
